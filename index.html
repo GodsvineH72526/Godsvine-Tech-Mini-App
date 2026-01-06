@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Godsvine Tech Hub Courses</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="photo.jpg">
+</head>
+<body>
+  <header class="site-header">
+    <img src="photo.jpg" alt="Godsvine Tech Hub Logo" class="logo">
+    <div>
+      <h1>GODSVINE TECH HUB</h1>
+      <p class="tagline">Where Creativity Births Innovation</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p>Welcome to <strong>Godsvine Tech Hub</strong></p>
+        <p>learn high-in-demand tech skills, online or offline.</p>
+      <div class="controls">
+        <div class="mode">
+          <label><input type="radio" name="mode" value="online" checked> Online</label>
+          <label><input type="radio" name="mode" value="offline"> Offline</label>
+        </div>
+        <input id="search" placeholder="Search courses (e.g., frontend, photoshop)" aria-label="Search courses">
+      </div>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="Course categories">
+      <button class="tab active" data-cat="web">Web Development</button>
+      <button class="tab" data-cat="design">Design & Editing</button>
+      <button class="tab" data-cat="data">Data</button>
+      <button class="tab" data-cat="soft">Soft Skills</button>
+    </nav>
+
+    <section id="courseList" class="courses" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <p>© 2025 app by Godsvine Tech Hub</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

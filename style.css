@@ -1,0 +1,44 @@
+:root{
+  --bg1:#1b0ea6; --bg2:#5a00ff; --card:rgba(255,255,255,0.12);
+  --accent:#ffdd00; --muted:rgba(255,255,255,0.85);
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:Inter,system-ui,Segoe UI,Roboto,Arial; background:linear-gradient(135deg,var(--bg1),var(--bg2));
+  color:#fff; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+.container{max-width:980px; margin:20px auto; padding:16px;}
+.site-header{display:flex; align-items:center; gap:14px; padding:18px; text-align:left; max-width:980px; margin:0 auto;}
+.logo{width:84px; height:auto; border-radius:12px; background:rgba(255,255,255,0.06); padding:6px}
+.site-header h1{margin:0;font-size:20px;letter-spacing:1px}
+.tagline{margin:4px 0 0; opacity:0.9; font-size:13px}
+
+.hero{background:var(--card); padding:14px; border-radius:10px; margin-bottom:12px; text-align:left}
+.controls{display:flex; gap:12px; margin-top:10px; align-items:center; flex-wrap:wrap}
+.mode label{margin-right:8px; font-weight:600; opacity:0.95}
+#search{flex:1; padding:10px 12px; border-radius:8px; border:none; outline:none; min-width:180px}
+
+.tabs{display:flex; gap:8px; margin:12px 0; flex-wrap:wrap}
+.tab{background:rgba(255,255,255,0.08); border:none; color:#fff; padding:8px 14px; border-radius:8px; cursor:pointer; font-weight:700}
+.tab.active{background:rgba(255,255,255,0.18); box-shadow:0 6px 20px rgba(0,0,0,0.2); transform:translateY(-2px)}
+
+.courses{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin-top:10px}
+.course-card{background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03)); padding:14px; border-radius:12px; border:1px solid rgba(255,255,255,0.06); transition:transform .18s ease, box-shadow .18s ease}
+.course-card:hover{transform:translateY(-6px); box-shadow:0 12px 30px rgba(0,0,0,0.25)}
+.course-card h3{margin:0 0 6px; color:var(--accent); font-size:16px}
+.meta{font-size:13px; opacity:0.95; margin-bottom:8px}
+.price{font-weight:800; margin-bottom:10px}
+.actions{display:flex; gap:8px; align-items:center}
+.enroll{background:#00c851; color:#05230b; border:none; padding:8px 12px; border-radius:8px; cursor:pointer; font-weight:800}
+.details{background:transparent; color:rgba(255,255,255,0.9); border:1px solid rgba(255,255,255,0.08); padding:8px 10px; border-radius:8px; cursor:pointer}
+
+.small{font-size:12px; opacity:0.9}
+
+footer{text-align:center; padding:18px 0; opacity:0.9; font-size:13px}
+
+/* responsive tweaks */
+@media (max-width:560px){
+  .site-header{padding:12px}
+  .logo{width:70px}
+  .course-card{padding:12px}
+}
